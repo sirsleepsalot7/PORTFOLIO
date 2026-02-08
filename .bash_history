@@ -17,3 +17,13 @@ cd GITdemo
 gf
 ifhihoifb
 FFKNN
+git init
+git add .
+git commit -m "initial commit"
+git branch -M main
+git remote add origin https://github.com/sirsleepsalot7/PORTFOLIO
+git push -u origin main
+git pull origin main --rebase
+git add .
+git commit
+git push origin main
